@@ -3,8 +3,6 @@
 
 ↑変更があればプルリクを出す
 
-[タスク](https://github.com/kotarou1192/fourecode/projects/1)
-
 面白そうなアイデアを形にしながら、就職で役立ちそうなポートフォリオを作るのが目的です。
 
 楽しく進められればいいかなと思っています。
@@ -14,6 +12,10 @@
 コード片評価サイトのバックエンドです。
 
 [フロントエンドはこちら](https://github.com/NULL-header/fec-frontend)
+
+↓このリポジトリのタスク管理
+
+[タスク](https://github.com/kotarou1192/fourecode/projects/1)
 
 ### プロジェクトの進め方
 
