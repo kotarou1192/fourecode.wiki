@@ -1,6 +1,8 @@
 ### このプロジェクトってなあに
 [プロジェクトについてのドキュメント](https://github.com/kotarou1192/fourecode/blob/develop/project-design.md)
 
+↑変更があればプルリクを出す
+
 [タスク](https://github.com/kotarou1192/fourecode/projects/1)
 
 面白そうなアイデアを形にしながら、就職で役立ちそうなポートフォリオを作るのが目的です。
