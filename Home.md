@@ -9,5 +9,6 @@
 
 ### プロジェクトの進め方
 
-- コミット関連の規約
-- 基本的な進め方
+[コミット関連の規約](https://github.com/kotarou1192/fourecode/wiki/commit)
+
+[基本的な進め方](https://github.com/kotarou1192/fourecode/wiki/operations)
