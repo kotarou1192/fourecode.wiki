@@ -9,6 +9,12 @@
 
 楽しく進められればいいかなと思っています。
 
+### このリポジトリってなあに
+
+コード片評価サイトのバックエンドです。
+
+[フロントエンドはこちら](https://github.com/NULL-header/fec-frontend)
+
 ### プロジェクトの進め方
 
 [コミット関連の規約](https://github.com/kotarou1192/fourecode/wiki/commit)
