@@ -22,3 +22,21 @@
 [コミット関連の規約](https://github.com/kotarou1192/fourecode/wiki/commit)
 
 [基本的な進め方](https://github.com/kotarou1192/fourecode/wiki/operations)
+
+### 環境について
+
+####ドメイン
+
+フロント：
+|ブランチ|ドメイン|
+|:--|:--|
+|pro|4ecode.com|
+|develop|dev.4ecode.com|
+|feature|feature.4ecode.com|
+
+API:
+|ブランチ|ドメイン|
+|:--|:--|
+|pro|api.4ecode.com|
+|develop|dev.api.4ecode.com|
+|feature|feature.api.4ecode.com|
