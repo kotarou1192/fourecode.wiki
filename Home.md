@@ -1,4 +1,4 @@
-### このプロジェクトってなあに
+# このプロジェクトってなあに
 [プロジェクトについてのドキュメント](https://github.com/kotarou1192/fourecode/blob/develop/project-design.md)
 
 ↑変更があればプルリクを出す
@@ -7,7 +7,7 @@
 
 楽しく進められればいいかなと思っています。
 
-### このリポジトリってなあに
+# このリポジトリってなあに
 
 コード片評価サイトのバックエンドです。
 
@@ -17,15 +17,15 @@
 
 [タスク](https://github.com/kotarou1192/fourecode/projects/1)
 
-### プロジェクトの進め方
+# プロジェクトの進め方
 
 [コミット関連の規約](https://github.com/kotarou1192/fourecode/wiki/commit)
 
 [基本的な進め方](https://github.com/kotarou1192/fourecode/wiki/operations)
 
-### 環境について
+# 環境について
 
-####ドメイン
+##ドメイン
 
 フロント：
 |ブランチ|ドメイン|
