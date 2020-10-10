@@ -39,4 +39,4 @@ API:
 |:--|:--|
 |pro|api.4ecode.com|
 |develop|dev.api.4ecode.com|
-|feature|feature.api.4ecode.com|
+|~feature~|~feature.api.4ecode.com~|
