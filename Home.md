@@ -28,11 +28,11 @@
 ## ドメイン
 
 フロント：
-|ブランチ|ドメイン|
-|:--|:--|
-|pro|4ecode.com|
-|develop|dev.4ecode.com|
-|feature|feature.4ecode.com|
+|ブランチ|ドメイン|備考|
+|:--|:--|:--|
+|pro|4ecode.com||
+|develop|dev.4ecode.com||
+|feature|feature.4ecode.com|ドメイン+ブランチ名|
 
 API:
 |ブランチ|ドメイン|
